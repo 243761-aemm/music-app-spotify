@@ -1,0 +1,16 @@
+  <nav class="navbar">
+      <div class="navbar-content">
+        <h1 class="logo">🎵 Spotify Clone</h1>
+        <div class="search-container">
+          <input 
+            type="text" 
+            [(ngModel)]="searchQuery"
+            (keyup.enter)="search()"
+            placeholder="Buscar canciones, artistas..."
+            class="search-input"
+          />
+          <button (click)="search()" class="search-btn">🔍</button>
+        </div>
+      </div>
+    </nav>
+  

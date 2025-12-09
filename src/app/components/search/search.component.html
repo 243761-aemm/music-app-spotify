@@ -1,0 +1,39 @@
+
+    <div class="search-container">
+      @if (loading) {
+        <div class="loading">
+          <div class="spinner"></div>
+          <p>Buscando canciones...</p>
+        </div>
+      } @else if (searchResults.length > 0) {
+        <h2 class="results-title">Resultados de búsqueda: "{{ currentQuery }}"</h2>
+        <div class="results-grid">
+          @for (track of searchResults; track track.id) {
+            <div class="track-card" (click)="selectTrack(track)">
+              <img [src]="track.album.images[1]?.url || track.album.images[0]?.url" 
+                   [alt]="track.name" 
+                   class="track-image" />
+              <div class="track-details">
+                <h3 class="track-name">{{ track.name }}</h3>
+                <p class="track-artist">{{ getArtistNames(track) }}</p>
+                <p class="track-album">{{ track.album.name }}</p>
+              </div>
+              <button class="play-icon">▶️</button>
+            </div>
+          }
+        </div>
+      } @else if (currentQuery) {
+        <div class="no-results">
+          <div class="icon">🔍</div>
+          <h2>No se encontraron resultados</h2>
+          <p>Intenta buscar con otras palabras clave</p>
+        </div>
+      } @else {
+        <div class="welcome">
+          <div class="icon">🎵</div>
+          <h2>Busca tu música favorita</h2>
+          <p>Usa la barra de búsqueda para encontrar canciones</p>
+        </div>
+      }
+    </div>
+  

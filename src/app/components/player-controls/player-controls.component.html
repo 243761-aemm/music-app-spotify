@@ -1,0 +1,21 @@
+ <div class="player-controls">
+      <div class="controls-content">
+        @if (currentTrack) {
+          <div class="track-info">
+            <img [src]="currentTrack.album.images[0]?.url" [alt]="currentTrack.name" class="track-thumb" />
+            <div class="track-details">
+              <p class="track-name">{{ currentTrack.name }}</p>
+              <p class="track-artist">{{ getArtistNames(currentTrack) }}</p>
+            </div>
+          </div>
+        } @else {
+          <div class="no-track">Selecciona una canción</div>
+        }
+        
+        <div class="control-buttons">
+          <button class="control-btn">⏮️</button>
+          <button class="control-btn play-btn">▶️</button>
+          <button class="control-btn">⏭️</button>
+        </div>
+      </div>
+    </div>

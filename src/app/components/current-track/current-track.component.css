@@ -1,0 +1,74 @@
+
+    .current-track-container {
+      background: linear-gradient(135deg, rgba(30, 58, 95, 0.6) 0%, rgba(45, 90, 143, 0.4) 100%);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(66, 165, 245, 0.2);
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .track-card {
+      text-align: center;
+      width: 100%;
+    }
+
+    .album-cover {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      aspect-ratio: 1;
+      border-radius: 15px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+      margin-bottom: 30px;
+      object-fit: cover;
+    }
+
+    .track-info {
+      padding: 20px;
+    }
+
+    .track-title {
+      font-size: 32px;
+      font-weight: bold;
+      margin: 0 0 15px 0;
+      color: #64b5f6;
+    }
+
+    .track-artist {
+      font-size: 20px;
+      margin: 0 0 10px 0;
+      color: #b3d9ff;
+    }
+
+    .track-album {
+      font-size: 18px;
+      margin: 0;
+      color: #90caf9;
+      opacity: 0.8;
+    }
+
+    .no-track {
+      text-align: center;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .icon {
+      font-size: 80px;
+      margin-bottom: 20px;
+    }
+
+    .no-track h2 {
+      color: #64b5f6;
+      margin: 0 0 10px 0;
+    }
+
+    .no-track p {
+      color: #b3d9ff;
+      font-size: 16px;
+    }
+  

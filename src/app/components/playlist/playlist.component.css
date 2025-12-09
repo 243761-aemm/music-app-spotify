@@ -1,0 +1,101 @@
+
+    .playlist-container {
+      background: linear-gradient(135deg, rgba(30, 58, 95, 0.6) 0%, rgba(45, 90, 143, 0.4) 100%);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(66, 165, 245, 0.2);
+      height: 100%;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .playlist-title {
+      margin: 0 0 20px 0;
+      font-size: 24px;
+      color: #64b5f6;
+      border-bottom: 2px solid rgba(66, 165, 245, 0.3);
+      padding-bottom: 15px;
+    }
+
+    .playlist-tracks {
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .playlist-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .playlist-item:hover {
+      background: rgba(66, 165, 245, 0.2);
+      transform: translateX(5px);
+    }
+
+    .playlist-thumb {
+      width: 50px;
+      height: 50px;
+      border-radius: 8px;
+      object-fit: cover;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    .playlist-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .playlist-track-name {
+      margin: 0;
+      font-size: 14px;
+      font-weight: bold;
+      color: white;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .playlist-track-artist {
+      margin: 5px 0 0 0;
+      font-size: 12px;
+      color: #b3d9ff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .remove-btn {
+      background: rgba(244, 67, 54, 0.3);
+      border: none;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      color: white;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .remove-btn:hover {
+      background: rgba(244, 67, 54, 0.6);
+      transform: scale(1.1);
+    }
+
+    .empty-playlist {
+      text-align: center;
+      color: rgba(255, 255, 255, 0.6);
+      padding: 40px 20px;
+    }
+  

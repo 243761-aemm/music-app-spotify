@@ -1,0 +1,20 @@
+
+    <div class="current-track-container">
+      @if (track) {
+        <div class="track-card">
+          <img [src]="track.album.images[0]?.url" [alt]="track.name" class="album-cover" />
+          <div class="track-info">
+            <h2 class="track-title">{{ track.name }}</h2>
+            <p class="track-artist">{{ getArtistNames(track) }}</p>
+            <p class="track-album">{{ track.album.name }}</p>
+          </div>
+        </div>
+      } @else {
+        <div class="no-track">
+          <div class="icon">🎵</div>
+          <h2>No hay canción seleccionada</h2>
+          <p>Busca y selecciona una canción para comenzar</p>
+        </div>
+      }
+    </div>
+  
